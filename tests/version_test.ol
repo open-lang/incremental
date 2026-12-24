@@ -2,5 +2,5 @@
 use lib.version { VERSION }
 
 test "the package says its version" {
-    assert_eq(VERSION, "0.2.0")
+    assert_eq(VERSION, "0.2.1")
 }
