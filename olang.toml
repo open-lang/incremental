@@ -3,3 +3,4 @@ name = "incremental"
 version = "0.2.0"
 authors = []
 license = "MIT"
+olang = "1.2.0"
