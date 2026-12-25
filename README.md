@@ -27,7 +27,7 @@ println(explain_query(recounted, COUNT, "a.txt").how)    // verified
 otc add open-lang/incremental
 ```
 
-It needs olang 1.2.0 or newer.
+It needs olang 1.2.2 or newer.
 
 ## How it works
 
